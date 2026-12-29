@@ -5,4 +5,6 @@ AI & machine learning engineering student at ISMAGI · Rabat, Morocco
 - **[Local LLM benchmark](https://github.com/ayoubsalihi/CO2_Tracking_Models)** — I use Python and CodeCarbon to compare Gemma’s accuracy, response time and estimated energy per answer.
 - **[2030 World Cup infrastructure](https://github.com/ayoubsalihi/coupe-2030)** — I built a MySQL pipeline for 240+ stadiums and visualized the data in Power BI.
 
+I want to start a football analytics agency in Morocco. I’d like to help scouts find players in the Botola they might miss if they only looked at goals and assists.
+
 **5th in Morocco’s national Web Technologies qualifiers** for WorldSkills Shanghai 2026 · Former CMC Laayoune ambassador
