@@ -1,6 +1,6 @@
 ![Ayoub Salihi](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=1400&pause=1000&color=3984D6&vCenter=true&repeat=false&width=220&height=36&lines=Ayoub+Salihi)
 
-AI & machine learning engineering student at ISMAGI · Rabat, Morocco
+AI & machine learning engineering student at ISMAGI · Rabat, Morocco <br/>
 Chosen last projects:
 
 - **[Local LLM benchmark](https://github.com/ayoubsalihi/CO2_Tracking_Models)** — I use Python and CodeCarbon to compare Gemma’s accuracy, response time and estimated energy per answer.
